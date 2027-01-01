@@ -1,8 +1,0 @@
-{
-  "id": "com.sahil.flyin7",
-  "name": "FlyIn7",
-  "version": "1.0",
-  "author": "Sahil",
-  "description": "iOS 7 style icon fly-in animation",
-  "script": "tweak.js"
-}
