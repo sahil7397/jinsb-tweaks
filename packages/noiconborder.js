@@ -17,22 +17,16 @@ function cleanIcon(iconView) {
     try {
         stripLayer(iconView.call("layer"));
 
-        const subviews = iconView.call("subviews");
+        var subviews = iconView.call("subviews");
         if (subviews) {
-            for (let i = 0; i < subviews.count(); i++) {
-                const v = subviews.objectAtIndex(i);
+            for (var i = 0; i < subviews.count(); i++) {
+                var v = subviews.objectAtIndex(i);
                 stripLayer(v.call("layer"));
-                const inner = v.call("subviews");
-                if (inner) {
-                    for (let j = 0; j < inner.count(); j++) {
-                        stripLayer(inner.objectAtIndex(j).call("layer"));
-                    }
-                }
             }
         }
 
         try {
-            const iv = iconView.call("iconImageView");
+            var iv = iconView.call("iconImageView");
             if (iv) {
                 stripLayer(iv.call("layer"));
                 iv.call("setClipsToBounds:", true);
@@ -40,14 +34,14 @@ function cleanIcon(iconView) {
         } catch (e) {}
 
         try {
-            const glass = iconView.call("glassView");
+            var glass = iconView.call("glassView");
             if (glass) glass.call("setHidden:", true);
         } catch (e) {}
 
-        const layer = iconView.call("layer");
-        const sublayers = layer.call("sublayers");
+        var layer = iconView.call("layer");
+        var sublayers = layer.call("sublayers");
         if (sublayers) {
-            for (let k = 0; k < sublayers.count(); k++) {
+            for (var k = 0; k < sublayers.count(); k++) {
                 stripLayer(sublayers.objectAtIndex(k));
             }
         }
@@ -57,9 +51,9 @@ function cleanIcon(iconView) {
 }
 
 function runCleanup() {
-    const icons = views("SBIconView");
+    var icons = views("SBIconView");
     log("NoIconBorder: Found " + icons.length + " icons");
-    for (let i = 0; i < icons.length; i++) {
+    for (var i = 0; i < icons.length; i++) {
         cleanIcon(icons[i]);
     }
     log("NoIconBorder: Cleanup done");
