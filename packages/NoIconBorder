@@ -1,8 +1,0 @@
-{
-  "id": "com.sahil.noiconborder",
-  "name": "NoIconBorder",
-  "version": "1.0",
-  "author": "Sahil",
-  "description": "Removes round white glass border from icons on iOS 26/27",
-  "script": "noiconborder.js"
-}
