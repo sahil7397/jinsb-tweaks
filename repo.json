@@ -3,13 +3,13 @@
   "description": "My jinsb tweaks",
   "packages": [
     {
-      "id": "com.sahil.flyin7",
-      "name": "FlyIn7",
+      "id": "com.sahil.noiconborder",
+      "name": "NoIconBorder",
       "version": "1.0",
       "author": "Sahil",
-      "description": "iOS 7 style icon fly-in animation",
-      "section": "Animations",
-      "file": "packages/com.sahil.flyin7-1.0.json"
+      "description": "Removes round white glass border from icons",
+      "section": "Appearance",
+      "file": "packages/com.sahil.noiconborder-1.0.json"
     }
   ],
   "icon": "icon.png"
