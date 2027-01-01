@@ -4,5 +4,5 @@
   "version": "1.0",
   "author": "Sahil",
   "description": "iOS 7 style icon fly-in animation",
-  "script": "tweaks.js"
+  "script": "tweak.js"
 }
