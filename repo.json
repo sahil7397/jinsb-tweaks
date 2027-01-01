@@ -7,7 +7,7 @@
       "name": "NoIconBorder",
       "version": "1.0",
       "author": "Sahil",
-      "description": "Removes round white glass border from icons",
+      "description": "Removes round white glass border from icons on iOS 26/27",
       "section": "Appearance",
       "file": "packages/com.sahil.noiconborder-1.0.json"
     }
