@@ -1,0 +1,16 @@
+{
+  "name": "Sahil Tweaks",
+  "description": "My jinsb tweaks",
+  "packages": [
+    {
+      "id": "com.sahil.flyin7",
+      "name": "FlyIn7",
+      "version": "1.0",
+      "author": "Sahil",
+      "description": "iOS 7 style icon fly-in animation",
+      "section": "Animations",
+      "file": "packages/com.sahil.flyin7-1.0.json"
+    }
+  ],
+  "icon": "icon.png"
+}
